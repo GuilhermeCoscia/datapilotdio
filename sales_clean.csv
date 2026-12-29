@@ -1,0 +1,251 @@
+pedido_id;data;nome_cliente;sobrenome_cliente;categoria;produto;cidade;quantidade;preco_unitario;status;nome_completo;receita;mes
+1001;2025-02-10 22:21:41.204819;Mariana;Rodrigues;Eletrônicos;Notebook;Rio de Janeiro;4;91,79;concluido;Mariana Rodrigues;367,16;2025-02
+1002;2025-08-25 19:39:45.542168;Bruno;Ferreira;Livros;Ficção Científica;Porto Alegre;4;454,31;concluido;Bruno Ferreira;1817,24;2025-08
+1003;2025-12-17 20:14:27.469879;Bruno;Pereira;Livros;Romance;São Paulo;3;153,06;concluido;Bruno Pereira;459,18;2025-12
+1004;2025-11-12 18:13:00.722891;Mariana;Rodrigues;Casa;Luminária;Belo Horizonte;2;174,38;concluido;Mariana Rodrigues;348,76;2025-11
+1005;2025-04-10 09:44:05.783132;Gabriela;Santos;Casa;Aspirador;Porto Alegre;3;613,54;concluido;Gabriela Santos;1840,62;2025-04
+1006;2025-06-15 04:31:48.433734;Felipe;Almeida;Esportes;Bicicleta;Salvador;2;394,53;cancelado;Felipe Almeida;789,06;2025-06
+1007;2025-07-12 23:07:57.108433;Isabela;Rodrigues;Eletrônicos;Fone Bluetooth;Porto Alegre;2;878,49;concluido;Isabela Rodrigues;1756,98;2025-07
+1008;2025-03-31 04:08:40.481927;Eduarda;Pereira;Livros;Romance;São Paulo;3;327,03;cancelado;Eduarda Pereira;981,09;2025-03
+1009;2025-04-08 22:39:02.168674;Bruno;Ferreira;Roupas;Camiseta;Rio de Janeiro;3;699,45;concluido;Bruno Ferreira;2098,35;2025-04
+1010;2025-03-28 05:58:33.253012;Isabela;Pereira;Eletrônicos;Fone Bluetooth;São Paulo;3;456,91;pendente;Isabela Pereira;1370,73;2025-03
+1011;2025-12-29 12:54:56.385542;Carla;Oliveira;Casa;Panela Elétrica;São Paulo;2;638,86;concluido;Carla Oliveira;1277,72;2025-12
+1012;2025-09-29 21:41:12.289156;Gabriela;Ferreira;Esportes;Bicicleta;Curitiba;2;583,72;concluido;Gabriela Ferreira;1167,44;2025-09
+1013;2025-11-03 23:42:39.036144;Mariana;Oliveira;Livros;Ficção Científica;Curitiba;1;467,6;concluido;Mariana Oliveira;467,6;2025-11
+1014;2025-10-26 05:12:17.349397;Mariana;Souza;Livros;Biografia;Porto Alegre;3;904,31;pendente;Mariana Souza;2712,93;2025-10
+1015;2025-12-16 09:09:23.855421;Eduarda;Pereira;Livros;Biografia;Recife;3;348,58;concluido;Eduarda Pereira;1045,74;2025-12
+1016;2025-02-08 00:11:33.975903;João;Rodrigues;Livros;Negócios;Curitiba;4;197,17;cancelado;João Rodrigues;788,68;2025-02
+1017;2025-11-18 14:33:15.180722;Henrique;Souza;Casa;Luminária;Porto Alegre;3;655,46;concluido;Henrique Souza;1966,38;2025-11
+1018;2025-01-24 09:20:57.831325;Felipe;Lima;Eletrônicos;Smartphone;São Paulo;2;809,1;pendente;Felipe Lima;1618,2;2025-01
+1019;2025-06-22 11:57:06.506024;Bruno;Silva;Esportes;Colchonete;São Paulo;1;71,83;concluido;Bruno Silva;71,83;2025-06
+1020;2025-08-05 08:28:54.939759;Eduarda;Santos;Casa;Aspirador;Curitiba;1;446,41;concluido;Eduarda Santos;446,41;2025-08
+1021;2025-05-11 02:30:21.686746;Henrique;Silva;Casa;Luminária;Recife;2;851,63;pendente;Henrique Silva;1703,26;2025-05
+1022;2025-02-22 15:02:10.120481;Mariana;Silva;Roupas;Camiseta;São Paulo;2;720,9;concluido;Mariana Silva;1441,8;2025-02
+1023;2025-03-12 04:02:53.493975;Ana;Rodrigues;Eletrônicos;Notebook;Belo Horizonte;2;942,5;concluido;Ana Rodrigues;1885,0;2025-03
+1024;2025-10-29 03:22:24.578313;Isabela;Rodrigues;Esportes;Bola de Futebol;Curitiba;2;521,24;concluido;Isabela Rodrigues;1042,48;2025-10
+1025;2025-04-26 11:39:45.542168;Lucas;Rodrigues;Livros;Ficção Científica;São Paulo;4;638,9;concluido;Lucas Rodrigues;2555,6;2025-04
+1026;2025-04-23 13:29:38.313253;Mariana;Silva;Livros;Ficção Científica;Rio de Janeiro;1;311,77;concluido;Mariana Silva;311,77;2025-04
+1027;2025-12-03 05:23:51.325301;Felipe;Silva;Casa;Luminária;Recife;2;902,0;concluido;Felipe Silva;1804,0;2025-12
+1028;2025-02-21 03:57:06.506024;Bruno;Oliveira;Esportes;Bola de Futebol;Curitiba;1;370,2;concluido;Bruno Oliveira;370,2;2025-02
+1029;2025-11-30 07:13:44.096385;Diego;Pereira;Casa;Cafeteira;São Paulo;2;710,74;cancelado;Diego Pereira;1421,48;2025-11
+1030;2025-12-03 05:23:51.325301;Lucas;Souza;Casa;Cafeteira;Recife;3;403,87;concluido;Lucas Souza;1211,61;2025-12
+1031;2025-08-06 19:33:58.554216;Lucas;Lima;Casa;Luminária;Rio de Janeiro;1;549,06;concluido;Lucas Lima;549,06;2025-08
+1032;2025-03-01 22:27:28.192771;Henrique;Santos;Roupas;Calça Jeans;Recife;2;693,6;concluido;Henrique Santos;1387,2;2025-03
+1033;2025-02-25 13:12:17.349397;Bruno;Ferreira;Eletrônicos;Fone Bluetooth;Rio de Janeiro;1;500,67;concluido;Bruno Ferreira;500,67;2025-02
+1034;2025-04-14 18:59:16.626506;Bruno;Souza;Casa;Luminária;Belo Horizonte;4;864,98;concluido;Bruno Souza;3459,92;2025-04
+1035;2025-07-30 12:08:40.481927;Felipe;Silva;Esportes;Halteres;Rio de Janeiro;3;418,66;cancelado;Felipe Silva;1255,98;2025-07
+1036;2025-02-25 13:12:17.349397;Henrique;Ferreira;Eletrônicos;Monitor;São Paulo;1;627,07;pendente;Henrique Ferreira;627,07;2025-02
+1037;2025-06-15 04:31:48.433734;Ana;Almeida;Esportes;Bicicleta;Recife;1;348,26;concluido;Ana Almeida;348,26;2025-06
+1038;2025-02-10 22:21:41.204819;Isabela;Silva;Esportes;Colchonete;São Paulo;1;408,46;concluido;Isabela Silva;408,46;2025-02
+1039;2025-07-17 08:23:07.951807;Gabriela;Lima;Roupas;Jaqueta;São Paulo;2;437,65;concluido;Gabriela Lima;875,3;2025-07
+1040;2025-01-08 07:25:18.072289;Ana;Rodrigues;Livros;Ficção Científica;Rio de Janeiro;4;150,11;concluido;Ana Rodrigues;600,44;2025-01
+1041;2025-09-16 17:55:39.759036;Bruno;Ferreira;Eletrônicos;Monitor;Curitiba;3;118,93;concluido;Bruno Ferreira;356,79;2025-09
+1042;2025-01-20 00:05:46.987951;Felipe;Rodrigues;Livros;Ficção Científica;Porto Alegre;4;645,75;concluido;Felipe Rodrigues;2583,0;2025-01
+1043;2025-03-12 04:02:53.493975;Isabela;Lima;Livros;Biografia;Salvador;2;634,8;concluido;Isabela Lima;1269,6;2025-03
+1044;2025-03-04 20:37:35.421686;João;Souza;Roupas;Calça Jeans;Rio de Janeiro;2;641,56;concluido;João Souza;1283,12;2025-03
+1045;2025-10-30 14:27:28.192771;Felipe;Ferreira;Eletrônicos;Fone Bluetooth;Rio de Janeiro;2;53,09;concluido;Felipe Ferreira;106,18;2025-10
+1046;2025-01-20 00:05:46.987951;Diego;Santos;Esportes;Colchonete;São Paulo;1;333,79;concluido;Diego Santos;333,79;2025-01
+1047;2025-06-06 10:01:26.746987;Mariana;Oliveira;Casa;Panela Elétrica;Belo Horizonte;4;216,0;concluido;Mariana Oliveira;864,0;2025-06
+1048;2025-08-03 21:23:51.325301;Felipe;Costa;Esportes;Halteres;Salvador;1;747,01;concluido;Felipe Costa;747,01;2025-08
+1049;2025-07-07 02:47:42.650602;Diego;Costa;Livros;Ficção Científica;Curitiba;2;822,48;concluido;Diego Costa;1644,96;2025-07
+1050;2025-09-06 12:20:14.457831;Felipe;Santos;Livros;Romance;Belo Horizonte;3;260,71;concluido;Felipe Santos;782,13;2025-09
+1051;2025-10-20 08:52:02.891566;Ana;Pereira;Livros;Ficção Científica;Rio de Janeiro;1;646,08;concluido;Ana Pereira;646,08;2025-10
+1052;2025-05-24 06:15:54.216867;Diego;Souza;Eletrônicos;Monitor;Recife;2;153,37;concluido;Diego Souza;306,74;2025-05
+1053;2025-10-30 14:27:28.192771;Gabriela;Pereira;Roupas;Camiseta;Belo Horizonte;2;286,76;concluido;Gabriela Pereira;573,52;2025-10
+1054;2025-04-26 11:39:45.542168;Mariana;Almeida;Casa;Panela Elétrica;São Paulo;2;161,87;concluido;Mariana Almeida;323,74;2025-04
+1055;2025-12-26 14:44:49.156626;Isabela;Silva;Casa;Aspirador;Rio de Janeiro;1;294,42;cancelado;Isabela Silva;294,42;2025-12
+1056;2025-07-04 04:37:35.421686;João;Almeida;Eletrônicos;Notebook;São Paulo;1;652,38;cancelado;João Almeida;652,38;2025-07
+1057;2025-09-26 23:31:05.060240;Gabriela;Lima;Casa;Luminária;São Paulo;1;867,95;concluido;Gabriela Lima;867,95;2025-09
+1058;2025-11-15 16:23:07.951807;Bruno;Ferreira;Eletrônicos;Fone Bluetooth;São Paulo;2;220,31;concluido;Bruno Ferreira;440,62;2025-11
+1059;2025-10-17 10:41:55.662650;Eduarda;Lima;Livros;Ficção Científica;Rio de Janeiro;1;531,0;concluido;Eduarda Lima;531,0;2025-10
+1060;2025-11-06 21:52:46.265060;Mariana;Souza;Livros;Romance;Curitiba;4;676,77;pendente;Mariana Souza;2707,08;2025-11
+1061;2025-07-15 21:18:04.337349;Ana;Ferreira;Esportes;Colchonete;Rio de Janeiro;1;906,92;concluido;Ana Ferreira;906,92;2025-07
+1062;2025-01-15 14:50:36.144578;Lucas;Costa;Livros;Negócios;Rio de Janeiro;3;593,21;cancelado;Lucas Costa;1779,63;2025-01
+1063;2025-06-29 19:22:24.578313;Isabela;Santos;Roupas;Camiseta;Salvador;3;268,42;concluido;Isabela Santos;805,26;2025-06
+1064;2025-03-07 18:47:42.650602;Diego;Ferreira;Esportes;Halteres;Porto Alegre;2;607,31;concluido;Diego Ferreira;1214,62;2025-03
+1065;2025-11-21 12:43:22.409638;João;Ferreira;Casa;Cafeteira;Belo Horizonte;4;328,25;concluido;João Ferreira;1313,0;2025-11
+1066;2025-03-28 05:58:33.253012;Lucas;Souza;Roupas;Jaqueta;Rio de Janeiro;1;928,16;concluido;Lucas Souza;928,16;2025-03
+1067;2025-03-25 07:48:26.024096;Ana;Almeida;Esportes;Colchonete;Recife;1;400,7;concluido;Ana Almeida;400,7;2025-03
+1068;2025-04-01 15:13:44.096385;Bruno;Costa;Roupas;Jaqueta;São Paulo;2;662,17;concluido;Bruno Costa;1324,34;2025-04
+1069;2025-08-22 21:29:38.313253;Henrique;Souza;Eletrônicos;Monitor;Rio de Janeiro;1;56,25;concluido;Henrique Souza;56,25;2025-08
+1070;2025-07-27 13:58:33.253012;Mariana;Silva;Casa;Panela Elétrica;Recife;2;401,06;cancelado;Mariana Silva;802,12;2025-07
+1071;2025-12-13 10:59:16.626506;Ana;Costa;Livros;Ficção Científica;Belo Horizonte;2;835,72;concluido;Ana Costa;1671,44;2025-12
+1072;2025-06-02 00:46:15.903614;Henrique;Oliveira;Eletrônicos;Notebook;Porto Alegre;4;593,36;concluido;Henrique Oliveira;2373,44;2025-06
+1073;2025-04-13 07:54:13.012048;Bruno;Ferreira;Casa;Aspirador;Belo Horizonte;2;441,21;concluido;Bruno Ferreira;882,42;2025-04
+1074;2025-01-18 13:00:43.373493;Henrique;Pereira;Eletrônicos;Monitor;Curitiba;4;891,38;concluido;Henrique Pereira;3565,52;2025-01
+1075;2025-01-02 11:05:03.614457;Henrique;Lima;Livros;Biografia;Rio de Janeiro;4;816,4;concluido;Henrique Lima;3265,6;2025-01
+1076;2025-05-16 22:50:36.144578;Bruno;Santos;Casa;Cafeteira;São Paulo;4;329,83;cancelado;Bruno Santos;1319,32;2025-05
+1077;2025-12-04 16:28:54.939759;Isabela;Ferreira;Roupas;Camiseta;Rio de Janeiro;1;533,26;concluido;Isabela Ferreira;533,26;2025-12
+1078;2025-07-10 00:57:49.879518;Lucas;Santos;Roupas;Camiseta;São Paulo;4;483,19;concluido;Lucas Santos;1932,76;2025-07
+1079;2025-11-22 23:48:26.024096;Lucas;Lima;Casa;Cafeteira;Recife;3;613,47;concluido;Lucas Lima;1840,41;2025-11
+1080;2025-02-06 13:06:30.361445;Ana;Rodrigues;Livros;Negócios;Rio de Janeiro;4;340,71;concluido;Ana Rodrigues;1362,84;2025-02
+1081;2025-02-03 14:56:23.132530;Carla;Almeida;Esportes;Colchonete;Belo Horizonte;2;258,45;concluido;Carla Almeida;516,9;2025-02
+1082;2025-11-01 01:32:31.807228;Carla;Almeida;Casa;Luminária;Porto Alegre;4;870,09;concluido;Carla Almeida;3480,36;2025-11
+1083;2025-02-08 00:11:33.975903;Felipe;Almeida;Eletrônicos;Smartphone;Porto Alegre;3;880,35;concluido;Felipe Almeida;2641,05;2025-02
+1084;2025-01-18 13:00:43.373493;Bruno;Pereira;Esportes;Bola de Futebol;Rio de Janeiro;1;806,64;pendente;Bruno Pereira;806,64;2025-01
+1085;2025-05-28 15:31:05.060240;Lucas;Oliveira;Livros;Ficção Científica;Rio de Janeiro;2;930,06;pendente;Lucas Oliveira;1860,12;2025-05
+1086;2025-12-04 16:28:54.939759;João;Rodrigues;Livros;Biografia;Salvador;1;716,67;cancelado;João Rodrigues;716,67;2025-12
+1087;2025-09-09 10:30:21.686746;João;Rodrigues;Eletrônicos;Monitor;Curitiba;4;734,67;concluido;João Rodrigues;2938,68;2025-09
+1088;2025-02-05 02:01:26.746987;Carla;Almeida;Roupas;Calça Jeans;Porto Alegre;2;732,77;concluido;Carla Almeida;1465,54;2025-02
+1089;2025-11-02 12:37:35.421686;Ana;Costa;Livros;Romance;Recife;1;474,76;cancelado;Ana Costa;474,76;2025-11
+1090;2025-11-03 23:42:39.036144;Lucas;Santos;Esportes;Bola de Futebol;Porto Alegre;3;452,65;concluido;Lucas Santos;1357,95;2025-11
+1091;2025-10-20 08:52:02.891566;Diego;Pereira;Casa;Aspirador;São Paulo;2;254,81;concluido;Diego Pereira;509,62;2025-10
+1092;2025-11-25 21:58:33.253012;Henrique;Lima;Esportes;Halteres;Belo Horizonte;1;625,01;cancelado;Henrique Lima;625,01;2025-11
+1093;2025-03-28 05:58:33.253012;Lucas;Rodrigues;Esportes;Colchonete;São Paulo;4;299,73;concluido;Lucas Rodrigues;1198,92;2025-03
+1094;2025-12-23 16:34:41.927710;Ana;Souza;Roupas;Jaqueta;Curitiba;4;270,89;concluido;Ana Souza;1083,56;2025-12
+1095;2025-04-27 22:44:49.156626;Ana;Souza;Esportes;Bola de Futebol;Salvador;3;571,15;pendente;Ana Souza;1713,45;2025-04
+1096;2025-10-20 08:52:02.891566;Ana;Silva;Roupas;Calça Jeans;Belo Horizonte;3;410,13;concluido;Ana Silva;1230,39;2025-10
+1097;2025-07-30 12:08:40.481927;Bruno;Rodrigues;Roupas;Tênis;Rio de Janeiro;2;235,25;concluido;Bruno Rodrigues;470,5;2025-07
+1098;2025-10-11 14:21:41.204819;Ana;Ferreira;Livros;Biografia;São Paulo;3;781,69;concluido;Ana Ferreira;2345,07;2025-10
+1099;2025-08-17 01:09:23.855421;João;Silva;Livros;Romance;Salvador;3;822,42;concluido;João Silva;2467,26;2025-08
+1100;2025-08-22 21:29:38.313253;Henrique;Lima;Eletrônicos;Notebook;São Paulo;1;188,45;concluido;Henrique Lima;188,45;2025-08
+1101;2025-08-14 02:59:16.626506;Mariana;Lima;Esportes;Colchonete;São Paulo;1;41,87;concluido;Mariana Lima;41,87;2025-08
+1102;2025-10-11 14:21:41.204819;João;Lima;Eletrônicos;Notebook;São Paulo;2;342,56;cancelado;João Lima;685,12;2025-10
+1103;2025-09-26 23:31:05.060240;Mariana;Almeida;Esportes;Halteres;São Paulo;2;764,72;concluido;Mariana Almeida;1529,44;2025-09
+1104;2025-02-18 05:46:59.277108;Carla;Santos;Eletrônicos;Smartphone;Rio de Janeiro;1;802,84;concluido;Carla Santos;802,84;2025-02
+1105;2025-10-29 03:22:24.578313;Diego;Souza;Livros;Biografia;Belo Horizonte;1;161,57;cancelado;Diego Souza;161,57;2025-10
+1106;2025-07-15 21:18:04.337349;Lucas;Santos;Livros;Biografia;Rio de Janeiro;4;743,52;concluido;Lucas Santos;2974,08;2025-07
+1107;2025-04-27 22:44:49.156626;Carla;Oliveira;Livros;Romance;São Paulo;2;140,87;concluido;Carla Oliveira;281,74;2025-04
+1108;2025-07-07 02:47:42.650602;Ana;Almeida;Livros;Biografia;São Paulo;3;391,91;concluido;Ana Almeida;1175,73;2025-07
+1109;2025-12-19 07:19:31.084337;Isabela;Almeida;Casa;Cafeteira;Rio de Janeiro;3;948,73;concluido;Isabela Almeida;2846,19;2025-12
+1110;2025-11-09 20:02:53.493975;João;Silva;Livros;Negócios;São Paulo;3;211,22;concluido;João Silva;633,66;2025-11
+1111;2025-11-01 01:32:31.807228;Mariana;Costa;Roupas;Tênis;Curitiba;3;175,88;concluido;Mariana Costa;527,64;2025-11
+1112;2025-06-18 02:41:55.662650;Mariana;Oliveira;Livros;Biografia;São Paulo;2;421,86;concluido;Mariana Oliveira;843,72;2025-06
+1113;2025-10-14 12:31:48.433734;Bruno;Santos;Casa;Cafeteira;Rio de Janeiro;4;602,0;concluido;Bruno Santos;2408,0;2025-10
+1114;2025-05-21 08:05:46.987951;João;Oliveira;Casa;Panela Elétrica;Rio de Janeiro;2;888,6;concluido;João Oliveira;1777,2;2025-05
+1115;2025-09-07 23:25:18.072289;Lucas;Santos;Casa;Cafeteira;Rio de Janeiro;4;932,45;concluido;Lucas Santos;3729,8;2025-09
+1116;2025-08-21 10:24:34.698795;Isabela;Lima;Casa;Aspirador;São Paulo;2;98,72;concluido;Isabela Lima;197,44;2025-08
+1117;2025-04-01 15:13:44.096385;João;Almeida;Eletrônicos;Smartphone;São Paulo;1;161,27;concluido;João Almeida;161,27;2025-04
+1118;2025-04-07 11:33:58.554216;Lucas;Pereira;Eletrônicos;Smartphone;Recife;4;758,53;concluido;Lucas Pereira;3034,12;2025-04
+1119;2025-01-22 22:15:54.216867;Felipe;Ferreira;Roupas;Camiseta;São Paulo;1;282,63;concluido;Felipe Ferreira;282,63;2025-01
+1120;2025-02-19 16:52:02.891566;Ana;Lima;Eletrônicos;Monitor;Belo Horizonte;4;844,64;concluido;Ana Lima;3378,56;2025-02
+1121;2025-06-07 21:06:30.361445;Felipe;Silva;Casa;Luminária;Belo Horizonte;1;642,06;concluido;Felipe Silva;642,06;2025-06
+1122;2025-06-23 23:02:10.120481;Carla;Silva;Livros;Negócios;Rio de Janeiro;1;137,34;pendente;Carla Silva;137,34;2025-06
+1123;2025-03-01 22:27:28.192771;Bruno;Oliveira;Livros;Ficção Científica;Rio de Janeiro;3;796,76;concluido;Bruno Oliveira;2390,28;2025-03
+1124;2025-06-02 00:46:15.903614;Bruno;Oliveira;Casa;Luminária;Porto Alegre;4;196,37;cancelado;Bruno Oliveira;785,48;2025-06
+1125;2025-08-09 17:44:05.783132;Isabela;Rodrigues;Esportes;Bola de Futebol;Recife;2;422,5;pendente;Isabela Rodrigues;845,0;2025-08
+1126;2025-03-26 18:53:29.638554;Gabriela;Rodrigues;Casa;Cafeteira;São Paulo;1;540,25;concluido;Gabriela Rodrigues;540,25;2025-03
+1127;2025-05-03 19:05:03.614457;Gabriela;Rodrigues;Eletrônicos;Fone Bluetooth;Rio de Janeiro;1;493,2;concluido;Gabriela Rodrigues;493,2;2025-05
+1128;2025-05-14 00:40:28.915662;Isabela;Costa;Livros;Negócios;São Paulo;4;662,84;cancelado;Isabela Costa;2651,36;2025-05
+1129;2025-07-04 04:37:35.421686;Gabriela;Pereira;Casa;Luminária;Rio de Janeiro;3;632,21;concluido;Gabriela Pereira;1896,63;2025-07
+1130;2025-05-14 00:40:28.915662;Henrique;Costa;Livros;Ficção Científica;Curitiba;1;942,72;concluido;Henrique Costa;942,72;2025-05
+1131;2025-09-26 23:31:05.060240;Bruno;Lima;Casa;Cafeteira;São Paulo;2;949,47;concluido;Bruno Lima;1898,94;2025-09
+1132;2025-04-29 09:49:52.771084;Lucas;Costa;Casa;Panela Elétrica;Rio de Janeiro;2;507,56;concluido;Lucas Costa;1015,12;2025-04
+1133;2025-06-07 21:06:30.361445;Felipe;Ferreira;Eletrônicos;Monitor;Salvador;1;122,11;concluido;Felipe Ferreira;122,11;2025-06
+1134;2025-05-18 09:55:39.759036;Bruno;Ferreira;Casa;Cafeteira;São Paulo;4;700,98;pendente;Bruno Ferreira;2803,92;2025-05
+1135;2025-03-07 18:47:42.650602;João;Costa;Livros;Romance;Rio de Janeiro;3;928,65;pendente;João Costa;2785,95;2025-03
+1136;2025-09-07 23:25:18.072289;Isabela;Silva;Roupas;Camiseta;Curitiba;1;326,27;concluido;Isabela Silva;326,27;2025-09
+1137;2025-03-26 18:53:29.638554;Ana;Ferreira;Livros;Romance;São Paulo;3;457,01;concluido;Ana Ferreira;1371,03;2025-03
+1138;2025-04-19 04:14:27.469879;Carla;Souza;Eletrônicos;Monitor;São Paulo;2;423,67;concluido;Carla Souza;847,34;2025-04
+1139;2025-10-17 10:41:55.662650;Ana;Ferreira;Roupas;Tênis;São Paulo;1;82,05;cancelado;Ana Ferreira;82,05;2025-10
+1140;2025-12-13 10:59:16.626506;Diego;Pereira;Casa;Cafeteira;Recife;2;650,12;concluido;Diego Pereira;1300,24;2025-12
+1141;2025-09-02 03:05:03.614457;Bruno;Rodrigues;Esportes;Colchonete;São Paulo;1;358,3;pendente;Bruno Rodrigues;358,3;2025-09
+1142;2025-12-01 18:18:47.710843;Isabela;Souza;Roupas;Camiseta;São Paulo;1;755,53;cancelado;Isabela Souza;755,53;2025-12
+1143;2025-11-08 08:57:49.879518;Gabriela;Almeida;Roupas;Calça Jeans;São Paulo;4;796,39;concluido;Gabriela Almeida;3185,56;2025-11
+1144;2025-06-25 10:07:13.734939;Mariana;Rodrigues;Casa;Aspirador;São Paulo;3;786,43;concluido;Mariana Rodrigues;2359,29;2025-06
+1145;2025-10-08 16:11:33.975903;Isabela;Souza;Esportes;Colchonete;Curitiba;1;416,25;cancelado;Isabela Souza;416,25;2025-10
+1146;2025-04-30 20:54:56.385542;Henrique;Lima;Esportes;Bola de Futebol;São Paulo;4;329,21;concluido;Henrique Lima;1316,84;2025-04
+1147;2025-06-18 02:41:55.662650;Gabriela;Pereira;Eletrônicos;Notebook;Belo Horizonte;3;720,17;concluido;Gabriela Pereira;2160,51;2025-06
+1148;2025-07-14 10:13:00.722891;Ana;Ferreira;Roupas;Camiseta;Belo Horizonte;4;768,27;cancelado;Ana Ferreira;3073,08;2025-07
+1149;2025-12-17 20:14:27.469879;Ana;Costa;Esportes;Halteres;Recife;3;484,5;concluido;Ana Costa;1453,5;2025-12
+1150;2025-11-06 21:52:46.265060;Henrique;Rodrigues;Eletrônicos;Smartphone;São Paulo;2;852,12;concluido;Henrique Rodrigues;1704,24;2025-11
+1151;2025-06-28 08:17:20.963855;Ana;Souza;Esportes;Bola de Futebol;Recife;3;166,68;concluido;Ana Souza;500,04;2025-06
+1152;2025-08-27 06:44:49.156626;Ana;Pereira;Roupas;Tênis;Belo Horizonte;3;839,35;concluido;Ana Pereira;2518,05;2025-08
+1153;2025-03-15 02:13:00.722891;Carla;Lima;Esportes;Halteres;São Paulo;3;122,93;pendente;Carla Lima;368,79;2025-03
+1154;2025-10-21 19:57:06.506024;Lucas;Almeida;Roupas;Tênis;Porto Alegre;1;175,48;concluido;Lucas Almeida;175,48;2025-10
+1155;2025-07-21 17:38:18.795180;Felipe;Souza;Casa;Luminária;Recife;2;523,46;concluido;Felipe Souza;1046,92;2025-07
+1156;2025-07-14 10:13:00.722891;Isabela;Pereira;Livros;Negócios;São Paulo;1;96,78;concluido;Isabela Pereira;96,78;2025-07
+1157;2025-10-07 05:06:30.361445;Eduarda;Santos;Eletrônicos;Smartphone;Recife;2;83,32;pendente;Eduarda Santos;166,64;2025-10
+1158;2025-08-19 23:19:31.084337;Carla;Rodrigues;Casa;Cafeteira;Rio de Janeiro;1;35,47;concluido;Carla Rodrigues;35,47;2025-08
+1159;2025-01-27 07:31:05.060240;Eduarda;Souza;Casa;Panela Elétrica;Belo Horizonte;1;434,23;cancelado;Eduarda Souza;434,23;2025-01
+1160;2025-04-16 06:04:20.240963;Bruno;Souza;Livros;Romance;Salvador;4;743,78;concluido;Bruno Souza;2975,12;2025-04
+1161;2025-03-06 07:42:39.036144;João;Pereira;Esportes;Bicicleta;Rio de Janeiro;1;66,88;cancelado;João Pereira;66,88;2025-03
+1162;2025-09-25 12:26:01.445783;Carla;Lima;Livros;Romance;Porto Alegre;4;631,82;pendente;Carla Lima;2527,28;2025-09
+1163;2025-01-12 16:40:28.915662;Eduarda;Rodrigues;Casa;Luminária;Rio de Janeiro;1;788,16;cancelado;Eduarda Rodrigues;788,16;2025-01
+1164;2025-03-15 02:13:00.722891;Mariana;Pereira;Casa;Cafeteira;Porto Alegre;4;188,72;pendente;Mariana Pereira;754,88;2025-03
+1165;2025-08-06 19:33:58.554216;Henrique;Pereira;Casa;Cafeteira;Belo Horizonte;2;169,38;concluido;Henrique Pereira;338,76;2025-08
+1166;2025-09-10 21:35:25.301204;Felipe;Santos;Esportes;Colchonete;São Paulo;3;822,63;concluido;Felipe Santos;2467,89;2025-09
+1167;2025-07-02 17:32:31.807228;Gabriela;Silva;Roupas;Tênis;Rio de Janeiro;2;788,16;concluido;Gabriela Silva;1576,32;2025-07
+1168;2025-11-11 07:07:57.108433;João;Souza;Eletrônicos;Notebook;Rio de Janeiro;2;528,13;concluido;João Souza;1056,26;2025-11
+1169;2025-12-01 18:18:47.710843;Diego;Almeida;Roupas;Calça Jeans;São Paulo;2;784,57;cancelado;Diego Almeida;1569,14;2025-12
+1170;2025-02-18 05:46:59.277108;Henrique;Almeida;Eletrônicos;Fone Bluetooth;São Paulo;3;119,87;pendente;Henrique Almeida;359,61;2025-02
+1171;2025-12-14 22:04:20.240963;Lucas;Costa;Eletrônicos;Monitor;Rio de Janeiro;2;395,95;concluido;Lucas Costa;791,9;2025-12
+1172;2025-08-12 15:54:13.012048;Gabriela;Costa;Eletrônicos;Fone Bluetooth;São Paulo;3;710,08;concluido;Gabriela Costa;2130,24;2025-08
+1173;2025-08-21 10:24:34.698795;Felipe;Souza;Livros;Biografia;São Paulo;4;270,57;concluido;Felipe Souza;1082,28;2025-08
+1174;2025-02-03 14:56:23.132530;Bruno;Santos;Livros;Negócios;Curitiba;2;723,38;concluido;Bruno Santos;1446,76;2025-02
+1175;2025-08-15 14:04:20.240963;Carla;Silva;Livros;Ficção Científica;Curitiba;2;496,32;concluido;Carla Silva;992,64;2025-08
+1176;2025-09-22 14:15:54.216867;Mariana;Souza;Casa;Cafeteira;Curitiba;1;721,49;concluido;Mariana Souza;721,49;2025-09
+1177;2025-07-31 23:13:44.096385;Gabriela;Souza;Livros;Biografia;Rio de Janeiro;2;460,18;concluido;Gabriela Souza;920,36;2025-07
+1178;2025-01-31 16:46:15.903614;Diego;Santos;Eletrônicos;Monitor;Recife;1;371,63;concluido;Diego Santos;371,63;2025-01
+1179;2025-07-10 00:57:49.879518;Felipe;Oliveira;Esportes;Bicicleta;Belo Horizonte;1;235,56;concluido;Felipe Oliveira;235,56;2025-07
+1180;2025-12-07 14:39:02.168674;Gabriela;Silva;Casa;Aspirador;São Paulo;4;225,67;concluido;Gabriela Silva;902,68;2025-12
+1181;2025-09-21 03:10:50.602409;Gabriela;Costa;Esportes;Bicicleta;São Paulo;1;722,61;pendente;Gabriela Costa;722,61;2025-09
+1182;2025-02-19 16:52:02.891566;Isabela;Almeida;Eletrônicos;Fone Bluetooth;Curitiba;2;143,8;concluido;Isabela Almeida;287,6;2025-02
+1183;2025-12-16 09:09:23.855421;Diego;Costa;Casa;Panela Elétrica;São Paulo;4;113,67;concluido;Diego Costa;454,68;2025-12
+1184;2025-12-16 09:09:23.855421;Henrique;Lima;Livros;Romance;Belo Horizonte;4;196,31;concluido;Henrique Lima;785,24;2025-12
+1185;2025-03-03 09:32:31.807228;Felipe;Lima;Casa;Luminária;Salvador;1;195,44;concluido;Felipe Lima;195,44;2025-03
+1186;2025-10-20 08:52:02.891566;Mariana;Souza;Casa;Cafeteira;São Paulo;1;788,14;pendente;Mariana Souza;788,14;2025-10
+1187;2025-05-28 15:31:05.060240;Bruno;Santos;Eletrônicos;Fone Bluetooth;São Paulo;2;399,63;concluido;Bruno Santos;799,26;2025-05
+1188;2025-08-05 08:28:54.939759;Bruno;Pereira;Roupas;Tênis;Salvador;3;941,21;concluido;Bruno Pereira;2823,63;2025-08
+1189;2025-06-12 06:21:41.204819;Felipe;Pereira;Roupas;Camiseta;Belo Horizonte;4;160,55;pendente;Felipe Pereira;642,2;2025-06
+1190;2025-10-13 01:26:44.819277;Gabriela;Silva;Roupas;Calça Jeans;São Paulo;1;632,99;pendente;Gabriela Silva;632,99;2025-10
+1191;2025-12-31 00:00:00.000000;Isabela;Lima;Livros;Biografia;Recife;1;445,59;concluido;Isabela Lima;445,59;2025-12
+1192;2025-10-17 10:41:55.662650;Eduarda;Oliveira;Livros;Ficção Científica;Recife;2;394,52;concluido;Eduarda Oliveira;789,04;2025-10
+1193;2025-12-06 03:33:58.554216;Lucas;Santos;Livros;Romance;Belo Horizonte;4;835,7;concluido;Lucas Santos;3342,8;2025-12
+1194;2025-12-11 23:54:13.012048;Felipe;Ferreira;Roupas;Calça Jeans;Curitiba;1;927,67;concluido;Felipe Ferreira;927,67;2025-12
+1195;2025-02-02 03:51:19.518072;Bruno;Pereira;Esportes;Colchonete;São Paulo;2;833,67;concluido;Bruno Pereira;1667,34;2025-02
+1196;2025-04-03 02:18:47.710843;Bruno;Costa;Eletrônicos;Fone Bluetooth;São Paulo;1;210,96;concluido;Bruno Costa;210,96;2025-04
+1197;2025-09-21 03:10:50.602409;Mariana;Ferreira;Roupas;Calça Jeans;Belo Horizonte;1;237,03;cancelado;Mariana Ferreira;237,03;2025-09
+1198;2025-08-03 21:23:51.325301;Bruno;Almeida;Eletrônicos;Monitor;Rio de Janeiro;4;635,31;concluido;Bruno Almeida;2541,24;2025-08
+1199;2025-01-18 13:00:43.373493;Mariana;Rodrigues;Roupas;Jaqueta;Curitiba;1;299,51;concluido;Mariana Rodrigues;299,51;2025-01
+1200;2025-02-03 14:56:23.132530;Diego;Costa;Esportes;Halteres;Porto Alegre;2;707,27;concluido;Diego Costa;1414,54;2025-02
+1201;2025-07-10 00:57:49.879518;Bruno;Rodrigues;Roupas;Tênis;São Paulo;4;553,27;cancelado;Bruno Rodrigues;2213,08;2025-07
+1202;2025-08-14 02:59:16.626506;Diego;Lima;Esportes;Bola de Futebol;Belo Horizonte;3;539,08;concluido;Diego Lima;1617,24;2025-08
+1203;2025-03-01 22:27:28.192771;Henrique;Almeida;Casa;Luminária;São Paulo;1;793,12;cancelado;Henrique Almeida;793,12;2025-03
+1204;2025-03-03 09:32:31.807228;Felipe;Ferreira;Livros;Romance;Recife;2;685,14;pendente;Felipe Ferreira;1370,28;2025-03
+1205;2025-02-16 18:41:55.662650;João;Costa;Casa;Aspirador;São Paulo;4;59,32;concluido;João Costa;237,28;2025-02
+1206;2025-07-26 02:53:29.638554;Henrique;Almeida;Roupas;Jaqueta;Belo Horizonte;2;80,26;concluido;Henrique Almeida;160,52;2025-07
+1207;2025-01-02 11:05:03.614457;Eduarda;Pereira;Livros;Romance;Belo Horizonte;3;585,43;concluido;Eduarda Pereira;1756,29;2025-01
+1208;2025-07-29 01:03:36.867469;Henrique;Ferreira;Esportes;Colchonete;Rio de Janeiro;3;479,87;concluido;Henrique Ferreira;1439,61;2025-07
+1209;2025-06-22 11:57:06.506024;Mariana;Oliveira;Roupas;Tênis;Curitiba;3;273,07;pendente;Mariana Oliveira;819,21;2025-06
+1210;2025-06-19 13:46:59.277108;Eduarda;Almeida;Livros;Romance;Curitiba;1;418,07;concluido;Eduarda Almeida;418,07;2025-06
+1211;2025-09-05 01:15:10.843373;Bruno;Costa;Roupas;Jaqueta;Belo Horizonte;4;728,49;concluido;Bruno Costa;2913,96;2025-09
+1212;2025-07-10 00:57:49.879518;Eduarda;Ferreira;Livros;Romance;Porto Alegre;4;791,35;concluido;Eduarda Ferreira;3165,4;2025-07
+1213;2025-09-22 14:15:54.216867;Lucas;Lima;Livros;Negócios;Salvador;1;548,52;concluido;Lucas Lima;548,52;2025-09
+1214;2025-10-05 18:01:26.746987;Carla;Rodrigues;Casa;Luminária;Rio de Janeiro;4;387,61;concluido;Carla Rodrigues;1550,44;2025-10
+1215;2025-12-03 05:23:51.325301;Mariana;Silva;Livros;Romance;Belo Horizonte;4;282,69;concluido;Mariana Silva;1130,76;2025-12
+1216;2025-10-18 21:46:59.277108;Henrique;Santos;Roupas;Tênis;São Paulo;3;512,56;concluido;Henrique Santos;1537,68;2025-10
+1217;2025-07-08 13:52:46.265060;Henrique;Pereira;Eletrônicos;Notebook;Porto Alegre;2;323,0;concluido;Henrique Pereira;646,0;2025-07
+1218;2025-06-29 19:22:24.578313;Diego;Ferreira;Eletrônicos;Fone Bluetooth;Belo Horizonte;2;551,15;concluido;Diego Ferreira;1102,3;2025-06
+1219;2025-03-26 18:53:29.638554;Mariana;Rodrigues;Casa;Cafeteira;Rio de Janeiro;4;654,14;concluido;Mariana Rodrigues;2616,56;2025-03
+1220;2025-08-06 19:33:58.554216;Ana;Lima;Esportes;Bola de Futebol;São Paulo;1;95,46;concluido;Ana Lima;95,46;2025-08
+1221;2025-02-19 16:52:02.891566;Diego;Costa;Eletrônicos;Fone Bluetooth;Recife;4;35,98;pendente;Diego Costa;143,92;2025-02
+1222;2025-12-06 03:33:58.554216;Felipe;Pereira;Casa;Panela Elétrica;Rio de Janeiro;4;229,23;concluido;Felipe Pereira;916,92;2025-12
+1223;2025-11-05 10:47:42.650602;Felipe;Almeida;Livros;Ficção Científica;Curitiba;3;853,48;concluido;Felipe Almeida;2560,44;2025-11
+1224;2025-02-12 09:26:44.819277;Felipe;Costa;Roupas;Calça Jeans;São Paulo;2;626,36;concluido;Felipe Costa;1252,72;2025-02
+1225;2025-10-14 12:31:48.433734;Bruno;Lima;Livros;Negócios;Salvador;3;192,34;concluido;Bruno Lima;577,02;2025-10
+1226;2025-02-12 09:26:44.819277;Carla;Almeida;Roupas;Tênis;São Paulo;1;849,59;concluido;Carla Almeida;849,59;2025-02
+1227;2025-09-21 03:10:50.602409;Bruno;Santos;Esportes;Bola de Futebol;São Paulo;4;465,01;concluido;Bruno Santos;1860,04;2025-09
+1228;2025-01-31 16:46:15.903614;Gabriela;Almeida;Casa;Cafeteira;Recife;2;470,62;pendente;Gabriela Almeida;941,24;2025-01
+1229;2025-06-28 08:17:20.963855;Eduarda;Santos;Casa;Aspirador;Recife;1;891,02;concluido;Eduarda Santos;891,02;2025-06
+1230;2025-08-28 17:49:52.771084;Gabriela;Oliveira;Eletrônicos;Notebook;São Paulo;4;89,43;concluido;Gabriela Oliveira;357,72;2025-08
+1231;2025-09-24 01:20:57.831325;Henrique;Rodrigues;Casa;Luminária;Rio de Janeiro;3;231,89;concluido;Henrique Rodrigues;695,67;2025-09
+1232;2025-06-02 00:46:15.903614;Isabela;Ferreira;Esportes;Bola de Futebol;Curitiba;3;570,98;concluido;Isabela Ferreira;1712,94;2025-06
+1233;2025-12-03 05:23:51.325301;Gabriela;Almeida;Eletrônicos;Smartphone;Recife;1;213,87;concluido;Gabriela Almeida;213,87;2025-12
+1234;2025-10-10 03:16:37.590361;Henrique;Ferreira;Livros;Biografia;Rio de Janeiro;4;656,77;concluido;Henrique Ferreira;2627,08;2025-10
+1235;2025-03-18 00:23:07.951807;Henrique;Costa;Casa;Luminária;Belo Horizonte;3;230,89;concluido;Henrique Costa;692,67;2025-03
+1236;2025-09-02 03:05:03.614457;Henrique;Souza;Livros;Romance;Porto Alegre;4;125,73;concluido;Henrique Souza;502,92;2025-09
+1237;2025-09-24 01:20:57.831325;Henrique;Silva;Livros;Ficção Científica;Curitiba;4;224,39;pendente;Henrique Silva;897,56;2025-09
+1238;2025-05-02 08:00:00.000000;Diego;Santos;Casa;Aspirador;Porto Alegre;1;421,8;concluido;Diego Santos;421,8;2025-05
+1239;2025-09-26 23:31:05.060240;Carla;Oliveira;Roupas;Tênis;Belo Horizonte;1;196,17;cancelado;Carla Oliveira;196,17;2025-09
+1240;2025-11-24 10:53:29.638554;João;Silva;Livros;Negócios;São Paulo;4;158,24;concluido;João Silva;632,96;2025-11
+1241;2025-10-26 05:12:17.349397;Eduarda;Pereira;Eletrônicos;Monitor;Recife;3;822,16;concluido;Eduarda Pereira;2466,48;2025-10
+1242;2025-10-05 18:01:26.746987;Gabriela;Ferreira;Casa;Panela Elétrica;Recife;2;328,16;cancelado;Gabriela Ferreira;656,32;2025-10
+1243;2025-08-19 23:19:31.084337;Carla;Almeida;Eletrônicos;Monitor;Porto Alegre;2;365,09;concluido;Carla Almeida;730,18;2025-08
+1244;2025-04-08 22:39:02.168674;Felipe;Lima;Livros;Negócios;São Paulo;3;85,57;concluido;Felipe Lima;256,71;2025-04
+1245;2025-10-17 10:41:55.662650;Gabriela;Rodrigues;Livros;Ficção Científica;São Paulo;4;361,99;concluido;Gabriela Rodrigues;1447,96;2025-10
+1246;2025-05-14 00:40:28.915662;Henrique;Almeida;Eletrônicos;Smartphone;Porto Alegre;1;277,3;concluido;Henrique Almeida;277,3;2025-05
+1247;2025-07-14 10:13:00.722891;Gabriela;Rodrigues;Livros;Romance;São Paulo;3;593,59;cancelado;Gabriela Rodrigues;1780,77;2025-07
+1248;2025-04-25 00:34:41.927710;Eduarda;Lima;Casa;Luminária;Salvador;4;222,93;concluido;Eduarda Lima;891,72;2025-04
+1249;2025-04-25 00:34:41.927710;Mariana;Souza;Livros;Biografia;Rio de Janeiro;2;847,85;concluido;Mariana Souza;1695,7;2025-04
+1250;2025-02-27 00:17:20.963855;Gabriela;Almeida;Eletrônicos;Smartphone;Curitiba;2;885,64;concluido;Gabriela Almeida;1771,28;2025-02
